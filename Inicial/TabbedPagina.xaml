@@ -16,8 +16,8 @@
                 CheckedChanged="RadioButton_CheckedChanged"
                 GroupName="Grupo01"/>
             <RadioButton 
-    Content="Opcion 02"
-    CheckedChanged="RadioButton_CheckedChanged"
+                Content="Opcion 02"
+                CheckedChanged="RadioButton_CheckedChanged"
                 GroupName="Grupo01"/>
             <RadioButton 
     Content="Opcion 03"
@@ -45,12 +45,69 @@
 
             <Label
                 x:Name="lblSlider"/>
+
+            <Stepper
+                x:Name="stepper"
+                Maximum="10"
+                Minimum="0"
+                Increment="2"
+                ValueChanged="stepper_ValueChanged"/>
+            <Label
+                x:Name="lblStepper"/>
+
+            <DatePicker/>
+            <TimePicker/>
+
         </StackLayout>
     </ContentPage>
     <ContentPage Title="Item03">
         <StackLayout>
-            <Label
-           Text="Pagina 03"/>
+
+            <Entry
+                Placeholder="Nombre"
+                PlaceholderColor="DarkSlateGray"
+                Keyboard="Text"/>
+            <Entry
+                Placeholder="Apellidos"
+                PlaceholderColor="DarkSlateGray"
+                Keyboard="Chat"/>
+            <Entry
+                Placeholder="Password"
+                PlaceholderColor="DarkSlateGray"
+                Keyboard="Text"
+                IsPassword="True"/>
+
+            <Entry
+                Placeholder="Telefono"
+                PlaceholderColor="DarkSlateGray"
+                Keyboard="Telephone"/>
+
+            <Entry
+                Placeholder="NCasa"
+                PlaceholderColor="DarkSlateGray"
+                Keyboard="Numeric"/>
+
+            <Entry
+                Placeholder="EMail"
+                PlaceholderColor="DarkSlateGray"
+                Keyboard="Email"/>
+
+            <Entry
+                Placeholder="Edad"
+                PlaceholderColor="DarkSlateGray"
+                Keyboard="Date"/>
+
+            <Entry
+                Placeholder="Sitio web"
+                PlaceholderColor="DarkSlateGray"
+                Keyboard="Url"/>
+
+        </StackLayout>
+    </ContentPage>
+
+    <ContentPage Title="Item04">
+        <StackLayout>
+            <WebView Source="http://www.una.ac.cr/" />
         </StackLayout>
     </ContentPage>
 </TabbedPage>
